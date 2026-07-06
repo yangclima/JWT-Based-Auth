@@ -1,0 +1,36 @@
+###
+
+# Client Server 
+
+GET http://localhost:3000/posts
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiSm9obiIsImlhdCI6MTc4MzM3ODUwMCwiZXhwIjoxNzgzMzc4NTMwfQ.9wEH0JHfGIvguvVRf7vbJNTwASw-Yw4bGH7AHtaI_Cg
+
+###
+
+# Auth Server 
+
+POST http://localhost:4000/login
+Content-Type: application/json
+
+{
+  "username": "John"
+}
+
+###
+
+POST http://localhost:4000/token
+Content-Type: application/json
+
+{
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiSm9obiIsImlhdCI6MTc4MzM3ODQ0M30.E3Fzss7eET0c1keYYTyR_Rliava3efW09dHKGNc7oTQ"
+}
+
+###
+
+DELETE http://localhost:4000/logout
+Content-Type: application/json
+
+{
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiSm9obiIsImlhdCI6MTc4MzM3ODQ0M30.E3Fzss7eET0c1keYYTyR_Rliava3efW09dHKGNc7oTQ"
+}
