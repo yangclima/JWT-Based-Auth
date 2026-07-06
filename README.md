@@ -1,3 +1,5 @@
+# Auth baseada em JWT
+
 Esse mini projeto é uma simulação do funcionamento e aplicação do JWT para autorização e autenticação, simulando a existência de dois servidores `authServer.js` e `clientServer.js` seguindo o fluxo:
 
 1. O frontend usa as credenciais para fazer um `POST /login` no servidor de autenticação obtendo então dois tokens, um de acesso que é o token que permitirá que ele faça a requisições contra os endpoints mas que tem um tempo de epiração muito curto e um de refresh, que tem a vida mais longa e permitirá que ele gere novos tokens de acesso, esse token de refresh é mantido também numa base de dados do servidor de auth
