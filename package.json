@@ -1,0 +1,37 @@
+{
+  "name": "jwt_based_auth",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yangclima/JWT-Based-Auth.git"
+  },
+  "keywords": [
+    "jwt",
+    "auth",
+    "authentication",
+    "authorization",
+    "express",
+    "nodejs"
+  ],
+  "author": "yangclima",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/yangclima/JWT-Based-Auth/issues"
+  },
+  "homepage": "https://github.com/yangclima/JWT-Based-Auth#readme",
+  "dependencies": {
+    "dotenv": "17.4.2",
+    "express": "5.2.1",
+    "jsonwebtoken": "9.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "3.1.14"
+  }
+}
